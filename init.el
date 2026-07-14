@@ -253,7 +253,10 @@
  (setq company-idle-delay 0.0)
  ;;(setq company-show-numbers t) ;; 
  (setq company-selection-wrap-around t)
- (setq company-transformers '(company-sort-by-occurrence)))
+ (setq company-transformers '(company-sort-by-occurrence))
+  :hook
+ ((prog-mode . company-mode)
+ )
 
 (use-package company-box
    :ensure t
